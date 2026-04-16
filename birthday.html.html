@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meri Pyari Bhenaaa 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #ff9ecf, #ff6fb5, #ffc0cb, #ff85a2);
+    background-size: 400% 400%;
+    animation: gradientBG 8s ease infinite;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    color: white;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* Login */
+#login {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Main */
+#main {
+    display: none;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.card {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: auto;
+}
+
+h1 {
+    text-shadow: 0 0 15px white;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Buttons */
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff4da6;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+for (let i = 0; i < 25; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+<!-- LOGIN -->
+<div id="login">
+    <div class="login-box">
+        <h2>Unlock your surprise 💖</h2>
+        <input type="password" id="password" placeholder="Enter password">
+        <br>
+        <button onclick="checkPassword()">Enter</button>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+    <div class="card">
+        <h1>Happy Birthday Meri Pyari Bhenaaa 🎂💖</h1>
+
+        <p>
+            You are honestly one of the best things in my life. Even though we are not real sisters,
+            the bond we share feels stronger than anything else. From endless gossip sessions to
+            sharing every small thing, you have become my safe place.
+            <br><br>
+            You understand me like no one else does, and that’s something really rare.
+            I’m truly lucky to have you. Stay the same, stay crazy, and never stop being my
+            favorite person 💕
+        </p>
+
+        <h2>Our Memories 💖</h2>
+
+        <div class="gallery">
+            <img src="file:///C:/Users/Tanmay/OneDrive/Documents/Desktop/birthday/a.jpg.jpg">
+            <img src="file:///C:/Users/Tanmay/OneDrive/Documents/Desktop/birthday/b.jpg.jpg">
+            <img src="file:///C:/Users/Tanmay/OneDrive/Documents/Desktop/birthday/c.jpg.jpg">
+            <img src="file:///C:/Users/Tanmay/OneDrive/Documents/Desktop/birthday/d.jpg.jpg">
+        </div>
+    </div>
+</div>
+
+<script>
+function checkPassword() {
+    let pass = document.getElementById("password").value;
+    if (pass === "meri payri bhena") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("main").style.display = "block";
+    } else {
+        alert("Wrong password 😢");
+    }
+}
+</script>
+
+</body>
+</html>
